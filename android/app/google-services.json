@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "618782146157",
+    "project_id": "album-familia-a9439",
+    "storage_bucket": "album-familia-a9439.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:618782146157:android:fc944281f094e2d25d0964",
+        "android_client_info": {
+          "package_name": "com.example.family"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8J8cZdKNFSaydJcbSuIZ85tDOkCXH5qQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
